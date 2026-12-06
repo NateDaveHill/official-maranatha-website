@@ -175,9 +175,9 @@
     "ru": "Каждое воскресенье с 10:00 примерно до 12:30"
   },
   "footer_service_notice": {
-    "de": "Am Sonntag, dem 13. Dezember, findet der Gottesdienst von 11:30 Uhr bis ca. 14:30 Uhr statt.",
-    "en": "On Sunday, December 13, the church service will run from 11:30 a.m. until approximately 2:30 p.m.",
-    "ru": "В воскресенье, 13 декабря, богослужение начнётся в 11:30 и продлится примерно до 14:30."
+    "de": "13.12. - findet der Gottesdienst von 11:30 Uhr bis ca. 14:30 Uhr statt.",
+    "en": "13.12. - service will run from 11:30 a.m. until approximately 2:30 p.m.",
+    "ru": "13.12. - богослужение начнётся в 11:30 и продлится примерно до 14:30."
   },
   "footer_translation": {
     "de": "mit englischer Übersetzung",
